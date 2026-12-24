@@ -12,7 +12,7 @@ In Colab: **Runtime → Change runtime type → T4 GPU**.
 from google.colab import drive
 drive.mount("/content/drive")
 
-!git clone https://github.com/Aymaneerrachidi/iavisuelle.git /content/iavisuelle
+!git clone https://github.com/Aymaneerrachidi/visuelle.git /content/iavisuelle
 %cd /content/iavisuelle
 %pip install -q -e ".[ml,data,report]"
 ```

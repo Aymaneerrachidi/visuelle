@@ -6,7 +6,7 @@ Ce document relie chaque exigence du sujet à une preuve vérifiable dans le dé
 
 **Preuves :**
 
-- dépôt public : <https://github.com/Aymaneerrachidi/iavisuelle> ;
+- dépôt public : <https://github.com/Aymaneerrachidi/visuelle> ;
 - code réutilisable dans `src/vlm_lab/` ;
 - notebooks numérotés dans `notebooks/` ;
 - paramètres versionnés dans `configs/` ;

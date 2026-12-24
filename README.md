@@ -8,6 +8,8 @@ Prism est une plateforme reproductible qui compare deux modèles vision-langage 
 
 ![Prism génère une légende avec BLIP Base](demo/preview.png)
 
+[Télécharger le dossier de remise (ZIP)](submission/Prism_remise_finale.zip) · [Ouvrir la démo GPU sur Colab](https://colab.research.google.com/github/Aymaneerrachidi/visuelle/blob/main/notebooks/05_demo.ipynb)
+
 ## Résultats finaux — Tesla T4
 
 Le benchmark final contient **3 000 prédictions** : 500 images Flickr8k identiques pour deux modèles et trois précisions. Chaque image possède cinq légendes humaines de référence. Les six configurations ont été exécutées sur une Tesla T4 avec le même décodage (`num_beams=3`, 40 nouveaux tokens maximum) et un warm-up exclu des mesures.
