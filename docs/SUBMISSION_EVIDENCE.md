@@ -54,7 +54,8 @@ L'application FastAPI permet de charger une image, choisir BLIP ou GIT, choisir 
 - notebook Colab prêt à lancer : [`../notebooks/05_demo.ipynb`](../notebooks/05_demo.ipynb) ;
 - interface web : `src/vlm_lab/web/` ;
 - API : [`../src/vlm_lab/api.py`](../src/vlm_lab/api.py) ;
-- scénario d'enregistrement : [`../demo/RECORDING_CHECKLIST.md`](../demo/RECORDING_CHECKLIST.md).
+- lancement autonome : [`../demo/README.md`](../demo/README.md) ;
+- capture de la démonstration : [`../demo/Prism_demo.mp4`](../demo/Prism_demo.mp4).
 
 ## 5. Rapport et soutenance
 

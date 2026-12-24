@@ -1,10 +1,22 @@
 # Démonstration (10 minutes)
 
+## Application web autonome
+
+Sous Windows, depuis la racine du dépôt :
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File demo/start.ps1
+```
+
+Garder le terminal ouvert et ouvrir [Prism dans le navigateur](http://127.0.0.1:8000/). Choisir **BLIP Base** et **Pleine** pour l'inférence sur CPU. Le premier essai peut télécharger environ 1 Go de poids. Pour préparer la soutenance, effectuer une première génération à l'avance avec [la photo de Rocco](rocco.jpg).
+
+La photo de Rocco est dans le domaine public, publiée par Mikebaldwin sur [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yellow_Lab_Rocco.jpg).
+
 ## Lancement sur Google Colab
 
-Ouvrir [`notebooks/05_demo.ipynb`](../notebooks/05_demo.ipynb), sélectionner un GPU T4 puis exécuter toutes les cellules. La dernière cellule attend que l'API réponde et affiche une URL `Démonstration prête`. Ouvrir cette URL pour utiliser le dashboard sans installer de tunnel public.
+Ouvrir [`notebooks/05_demo.ipynb`](../notebooks/05_demo.ipynb), sélectionner un GPU T4 puis exécuter toutes les cellules. Le tableau de bord apparaît sous la cellule de vérification. Sélectionner **BLIP Base / 4 bits** pour reproduire la configuration recommandée.
 
-Pour la courte vidéo demandée avec le projet, suivre [`RECORDING_CHECKLIST.md`](RECORDING_CHECKLIST.md).
+Le [clip de démonstration](Prism_demo.mp4) montre le chargement de l'image et la génération d'une légende.
 
 ## Préparation
 
@@ -19,6 +31,4 @@ Lancer le serveur sur un GPU, précharger BLIP avec une image et créer un quick
 5. **6:00–8:00 — résultats.** Ouvrir un run de 500 images, comparer BLEU/ROUGE/latence/VRAM et montrer deux erreurs qualitatives.
 6. **8:00–9:00 — robustesse.** Montrer l’API, l’export CSV et les tests.
 7. **9:00–10:00 — limites.** Biais, hallucinations, revue humaine et extension CLIPScore/human evaluation.
-
-Enregistrer la courte vidéo avec ce même scénario et placer uniquement son lien dans `demo/video.md` ; ne pas commiter un fichier vidéo lourd.
 

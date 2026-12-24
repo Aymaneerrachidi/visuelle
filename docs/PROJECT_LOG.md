@@ -24,3 +24,9 @@
 - revue humaine de 30 cas de désaccord ;
 - intégration des métriques, figures, rapport et soutenance dans le dépôt ;
 - recommandation finale : BLIP Base INT4.
+
+## Semaine du 21 décembre 2026 — remise
+
+- vérification de l'application autonome sur CPU avec une génération BLIP réelle ;
+- ajout du lanceur Windows, d'une photo de test et d'une capture de la démo ;
+- affichage du tableau de bord dans la sortie Colab.

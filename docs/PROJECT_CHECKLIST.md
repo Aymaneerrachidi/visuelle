@@ -24,15 +24,15 @@
 - [x] Review 30 rows in `qualitative_review.csv`
 - [x] Confirm BLIP Base INT4 as the final recommendation
 - [ ] Proofread the generated PDF and PowerPoint
-- [ ] Record the live demo video
+- [x] Capture the live captioning flow in `demo/Prism_demo.mp4`
 - [ ] Rehearse the ten-minute defense
 
 ## Final repository
 
 - [x] Copy lightweight final artifacts into `results/final/`
-- [ ] Add the video URL to `demo/video.md`
+- [x] Link the demo recording from `demo/video.md`
 - [x] Update README with measured headline numbers
 - [x] Commit and push final evidence
 - [x] Remove GitHub Actions at the team's request
-- [ ] Create release tag `v1.0.0`
+- [x] Verify standalone browser captioning with a real BLIP model
 

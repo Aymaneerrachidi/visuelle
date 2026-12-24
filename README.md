@@ -4,6 +4,10 @@ Prism est une plateforme reproductible qui compare deux modèles vision-langage 
 
 > Projet 7 · IA générative visuelle · Option A : produire des légendes exploitables pour documenter ou préparer un jeu LoRA.
 
+**Démonstration autonome** — lancer `powershell -NoProfile -ExecutionPolicy Bypass -File demo/start.ps1` sous Windows, puis ouvrir <http://127.0.0.1:8000/>. Le [guide de démonstration](demo/README.md) fournit une image d'essai et les étapes pour Colab.
+
+![Prism génère une légende avec BLIP Base](demo/preview.png)
+
 ## Résultats finaux — Tesla T4
 
 Le benchmark final contient **3 000 prédictions** : 500 images Flickr8k identiques pour deux modèles et trois précisions. Chaque image possède cinq légendes humaines de référence. Les six configurations ont été exécutées sur une Tesla T4 avec le même décodage (`num_beams=3`, 40 nouveaux tokens maximum) et un warm-up exclu des mesures.
